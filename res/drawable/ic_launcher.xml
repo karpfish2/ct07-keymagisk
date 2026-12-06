@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Щит с галочкой на скруглённом квадрате. Только заливки (fillType на API 23 нет):
+     галочка — отдельный контур поверх щита. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp" android:height="48dp"
+    android:viewportWidth="48" android:viewportHeight="48">
+    <path android:fillColor="#FF386A20"
+        android:pathData="M14,2h20a12,12 0 0 1 12,12v20a12,12 0 0 1 -12,12h-20a12,12 0 0 1 -12,-12v-20a12,12 0 0 1 12,-12z" />
+    <path android:fillColor="#FFB8F397"
+        android:pathData="M24,9l12,4.5v9c0,7.5 -5,13.5 -12,16c-7,-2.5 -12,-8.5 -12,-16v-9z" />
+    <path android:fillColor="#FF386A20"
+        android:pathData="M18.2,23.6l2.1,-2.1l2.6,2.6l5.8,-5.8l2.1,2.1l-7.9,7.9z" />
+</vector>
